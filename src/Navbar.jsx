@@ -9,9 +9,9 @@ export default function Navbar () {
     return (
         <>
             <BrowserRouter>
-                <nav className="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+                <nav className="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
                     <div className="container">
-                        <Link to='/' className="navbar-brand">UniversAndre</Link>
+                        <Link to='/' className="navbar-brand">UniverseProject</Link>
                         <button className="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                             <span className="navbar-toggler-icon"></span>
                         </button>

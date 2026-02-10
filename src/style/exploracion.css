@@ -1,5 +1,5 @@
 body { 
-background-color: #0b0c10; color: #fff; 
+    background-color: #0b1226; color: #fff; 
 }
 .descripcion {
     display: flex;
@@ -10,4 +10,9 @@ background-color: #0b0c10; color: #fff;
 }
 #misiones div div {
     padding: 12px;
+}
+
+.acordeon-bg {
+    background-color: #0f1b33;
+    color: #fff;
 }

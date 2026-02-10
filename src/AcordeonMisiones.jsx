@@ -4,12 +4,12 @@ export default function AcordeonMisiones() {
   return (
     <div className="accordion" id="misiones">
       {misiones.map((mision) => (
-        <div key={mision.id} className="accordion-item bg-dark border-light">
+        <div key={mision.id} className="accordion-item accordion-bg">
           <h2 className="accordion-header">
             <button
               className={`accordion-button ${
                 mision.show ? "" : "collapsed"
-              } bg-secondary text-white`}
+              } accordion-button-custom`}
               data-bs-toggle="collapse"
               data-bs-target={`#${mision.id}`}
             >
